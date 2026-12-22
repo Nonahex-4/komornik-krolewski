@@ -4,6 +4,8 @@ Przeglądarkowa gra akcji 2D w klimacie średniowiecznego rękopisu.
 Jako królewski komornik walczysz z dłużnikami i odbierasz im to,
 co są winni, kawałek po kawałku.
 
+**EN:** *The King's Bailiff* is a medieval manuscript boss-rush. Every body part has a price: cut off exactly what the debtor owes. Playable in English and Polish.
+
 https://nonahex-4.github.io/komornik-krolewski/
 
 <img width="1448" height="814" alt="image" src="https://github.com/user-attachments/assets/35d2748a-d9f6-47b5-9cab-ffc98b51086c" />
@@ -18,12 +20,17 @@ tyle, ile wynosi dług.
 - W kryzysie możesz wziąć kredyt. Uleczy cię, ale dług urośnie.
 
 ## Co jest w grze
+## Co jest w grze
 - sześciu dłużników, każdy z własną scenerią i muzyką
 - walka, w której liczy się oddech, uniki i dobrze wymierzona kontra
+- nowe ataki dłużników i królewskie edykty od drugiego roku
 - grosze, które po śmierci zostają na polu walki i można po nie wrócić
 - ulepszenia, przywileje i oceny za walki
-- automatyczny zapis postępu
-- sterowanie klawiaturą, myszą lub dotykiem
+- samouczek i łagodny poziom trudności
+- wersja polska i angielska
+- osobna głośność muzyki i efektów
+- automatyczny zapis postępu i kod zapisu do przeniesienia
+- sterowanie klawiaturą, myszą, padem lub dotykiem
 
 ## Sterowanie
 | Akcja | Klawiatura / mysz |
@@ -34,7 +41,7 @@ tyle, ile wynosi dług.
 | Mocny cios | K, prawy przycisk |
 | Szarża | L, środkowy przycisk |
 | Kredyt | E |
-| Wydanie reszty | R |
+| Wydanie reszty | R (przytrzymaj) |
 | Pauza / wyciszenie | P / M |
 
 ## Uruchomienie
